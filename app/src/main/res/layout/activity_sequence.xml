@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="#faf0e6"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <TextView
+        android:id="@+id/titleSequence"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Séquence Rythmique"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="#41436D"
+        android:gravity="center"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:id="@+id/niveauSequence"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Niveau : 0/5"
+        android:textSize="16sp"
+        android:textColor="#41436D"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:id="@+id/scoreSequence"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Score : 0"
+        android:textSize="16sp"
+        android:textColor="#41436D"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:id="@+id/timerSequence"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Temps : 10s"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:textColor="#E53935"
+        android:layout_marginBottom="8dp"/>
+
+    <ProgressBar
+        android:id="@+id/progressTimerSequence"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="30dp"
+        android:max="100"
+        android:progress="0"
+        android:progressTint="#41436D"
+        android:layout_marginBottom="10dp"/>
+
+    <TextView
+        android:id="@+id/instructionSequence"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Regarde la séquence ..."
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#41436D"
+        android:gravity="center"
+        android:layout_marginBottom="10dp"/>
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:columnCount="2"
+        android:rowCount="2"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="20dp">
+
+        <Button
+            android:id="@+id/btnRougeSequence"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="8dp"
+            android:backgroundTint="#E53935"
+            android:text="Rouge" />
+
+        <Button
+            android:id="@+id/btnBleuSequence"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="8dp"
+            android:backgroundTint="#1E88E5"
+            android:text="Bleu" />
+
+        <Button
+            android:id="@+id/btnVertSequence"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="8dp"
+            android:backgroundTint="#43A047"
+            android:text="Vert" />
+
+        <Button
+            android:id="@+id/btnJauneSequence"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="8dp"
+            android:backgroundTint="#FDD835"
+            android:text="Jaune" />
+
+    </GridLayout>
+    <Button
+        android:id="@+id/btnValiderSequence"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="VALIDER"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:background="@drawable/rounded_button"/>
+
+
+</LinearLayout>

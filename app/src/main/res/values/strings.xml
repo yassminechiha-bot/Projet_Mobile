@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">projet_mobile</string>
+    <string name="title_activity_anagram">AnagramActivity</string>
+    <string name="title_activity_microphone">microphoneActivity</string>
+    <string name="title_activity_sequence">SequenceActivity</string>
+    <string name="title_activity_mode_entrainement">activity_modeEntrainement</string>
+</resources>

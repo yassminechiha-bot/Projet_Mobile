@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="#faf0e6"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/titleModeTrain"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Mode entraînement "
+        android:textColor="#41436D"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="20dp"/>
+
+
+
+    <TextView
+        android:id="@+id/instructionsTrain"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sélectionne un jeu ! "
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:textColor="#41436D"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/btnAngle"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Angle Master"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:background="@drawable/rounded_button"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/btnMicro"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Chef d'orchestre"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:background="@drawable/rounded_button"
+        android:layout_marginBottom="20dp"/>
+    <Button
+        android:id="@+id/btnDessine"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Dessin de précision"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:background="@drawable/rounded_button"
+        android:layout_marginBottom="20dp"/>
+    <Button
+        android:id="@+id/btnDevineImage"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Devine Image"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:background="@drawable/rounded_button"
+        android:layout_marginBottom="20dp"/>
+    <Button
+        android:id="@+id/btnAnnagrame"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Annagramme"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:background="@drawable/rounded_button"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/btnSequence"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Séquence Rythmique"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:background="@drawable/rounded_button"
+        android:layout_marginBottom="20dp"/>
+
+
+
+
+</LinearLayout>

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="#faf0e6"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/titleGameAnagram"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Anagramme"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="#41436D"
+        android:gravity="center"
+        android:layout_marginBottom="20dp"/>
+
+
+
+    <TextView
+        android:id="@+id/AnagramProgress"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mot 1 / 5"
+        android:textSize="16sp"
+        android:textColor="#41436D"
+        android:layout_marginBottom="10dp"/>
+
+
+    <TextView
+        android:id="@+id/ScoreAnagram"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Score : 0"
+        android:textSize="16sp"
+        android:textColor="#41436D"
+        android:layout_marginBottom="20dp"/>
+
+
+    <TextView
+        android:id="@+id/AnagramTimer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Temps : 30s"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:textColor="#E53935"
+        android:layout_marginBottom="8dp"/>
+
+    <ProgressBar
+        android:id="@+id/AnagramProgressBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="12dp"
+        android:max="100"
+        android:progress="100"
+        android:progressTint="#41436D"
+        android:layout_marginBottom="20dp"/>
+
+
+    <TextView
+        android:id="@+id/WordAnagram"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ETNUISIE"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#41436D"
+        android:gravity="center"
+        android:layout_marginBottom="30dp"/>
+
+
+    <TextView
+        android:id="@+id/AnagramFeedback"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#41436D"
+        android:gravity="center"
+        android:layout_marginBottom="16dp"/>
+
+
+    <EditText
+        android:id="@+id/AnswerAnagram"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:hint="Entrez votre réponse"
+        android:textColorHint="#41436D"
+        android:textSize="18sp"
+        android:padding="12dp"
+        android:textColor="#41436D"
+        android:background="@drawable/recycler_border"
+        android:layout_marginBottom="20dp"/>
+
+
+    <Button
+        android:id="@+id/btnValiderAnagram"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="VALIDER"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:background="@drawable/rounded_button"/>
+
+</LinearLayout>
